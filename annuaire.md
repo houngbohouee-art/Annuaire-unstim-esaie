@@ -1,4 +1,4 @@
-# Salle de cours
+# UNSTIMS
  - Bibliothèque
  - Rectorat
  - Validation d'inscription
