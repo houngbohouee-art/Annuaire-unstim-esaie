@@ -1,3 +1,3 @@
-# Lieux-utiles-des-etudiants
+# UNSTIMS
  - Bibliothèque
  - Rectorat
