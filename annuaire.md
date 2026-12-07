@@ -1,3 +1,4 @@
-# Lieux-utiles-des-etudiants
+# Salle de cours
  - Bibliothèque
  - Rectorat
+ - Validation d'inscription
